@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: unicademo
+server:
+  port: 8080
